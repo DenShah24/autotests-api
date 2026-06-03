@@ -8,11 +8,6 @@ class APIClient:
     def __init__(self, client: Client):
         self.client = client
 
-    """
-            Базовый API клиент, принимающий объект httpx.Client.
-
-            :param client: экземпляр httpx.Client для выполнения HTTP-запросов
-            """
     def get(self, url: URL | str, params: QueryParams | None = None) -> Response:
         """
         Выполняет GET-запрос.
